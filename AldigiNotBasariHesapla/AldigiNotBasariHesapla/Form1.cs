@@ -19,6 +19,7 @@ namespace AldigiNotBasariHesapla
 
         private void btnHesapla_Click(object sender, EventArgs e)
         {
+            // Bu satır bir deneme satırı Ben Şükrü ,Yiğit kardeşimin bu uygulamada hep yüksek not hesaplaması dileği ile...
             int basari;
             if (Convert.ToInt32(txtNot.Text) >= 0 && Convert.ToInt32(txtNot.Text) <= 44)
             {
